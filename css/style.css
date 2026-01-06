@@ -1,0 +1,57 @@
+a{text-decoration: none !important;}
+.Left{padding: 60px 100px;}
+.heading{margin-top: 100px; font-family: sans-serif;}
+.heading h3{font-weight: 700;}
+.heading p{color: #5b5252;}
+.Login input{
+    border: none;
+    border-bottom: 1px solid grey;
+    border-radius: 0px;
+}
+.Login input:focus, .Login input:active{box-shadow: none; border-color: black;}
+.Button button{
+    background: rgb(255, 0, 0);
+    padding: 12px 25px;
+    border-radius: 3px;
+    color: white;
+    font-weight: 600;
+    font-size: 17px;
+    transition: 0.3s;
+}
+.Button button:hover{background-color: hsl(0, 95%, 37%);; color: white;}
+
+.icons i{
+    padding: 12px 14px;
+    color: white;
+    border: 2px solid;
+    transition: 0.3s;
+}
+
+.icons i.fb{background:#0000a2; border-color:#0000a2;}
+
+.icons i.tw{background:#43b9e9; border-color:#43b9e9;}
+
+.icons i.ig{ background:#f62146; border-color:#f62146;}
+
+.icons i.gg{ background:red; border-color:red;}
+
+.icons i:hover{
+    background-color: white;
+    color: inherit;
+}
+.Right{
+    background-image: url(https://images.pexels.com/photos/1367269/pexels-photo-1367269.jpeg?_gl=1*1mo4mgn*_ga*MTE2NzQ0NzkxOS4xNzY1MzY3MzIy*_ga_8JE65Q40S6*czE3Njc2Mjg5NDAkbzQkZzEkdDE3Njc2Mjg5NDYkajU0JGwwJGgw);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    min-height: 100vh;
+}
+@media screen and (max-width: 991px) {
+    .Left {padding: 60px 50px;}
+}
+@media screen and (max-width: 767px) {
+    .Left {padding: 60px 100px;}
+}
+@media screen and (max-width: 480px) {
+    .Left {padding: 17px 25px;}
+}
