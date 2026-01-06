@@ -53,5 +53,6 @@ a{text-decoration: none !important;}
     .Left {padding: 60px 100px;}
 }
 @media screen and (max-width: 480px) {
-    .Left {padding: 17px 25px;}
+    .Left {padding: 65px 25px;}
 }
+
